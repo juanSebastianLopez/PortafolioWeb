@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titulo -->
+    <title>Mi Portafolio Web</title>
+    <!-- Descripcion -->
+    <meta name="description" content="Encontraras todo lo relacionado sobre mi y mi experiencia en el mundo de las tecnologias.">
+    <!-- Autor -->
+    <meta name="author" content="Juan Sebastian Lopez"/>
+    <!-- Copyright -->
+    <meta name="copyright" content="Juan Sebastian Lopez2026">
+    <!-- Robots -->
+    <meta name="robots" content="index, follow" />
+    <!-- Control Cache -->
+    <meta http-equiv="cache-control" content="no-cache"/>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.min.css" as="style">
+    <!-- FavIcon -->
+    <link rel="icon" type="image/svg" href="/assets/images/svg/favicon.svg">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Navegador -->
+    <header class="container-fluid px-0 px-md-4 px-lg-5" id="header">
+      <nav class="navbar navbar-expand-lg text--white px-md-3 mt-md-0 pt-lg-3">
+        <div class="navbar-brand-logo d-flex justify-content-between align-items-center px-2">
+          <a class="navbar-brand text--white text--xlxl text--bold mx-0" href="#">jSebas</a>
+          <button class="navbar-toggler" type="button" id="menuHambur" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span id="menuOpen" class="navbar-toggler-icon d-block"></span>
+            <span id="menuX" class="d-none"><i class="fa-solid fa-x text-white w-100"></i></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse d-md-flex align-items-center justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link nav-link-a py-2 px-4" href="#">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-a py-2 px-4" href="#sobremi">Sobre mí</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-a py-2 px-4" href="#servicios">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-a py-2 px-4" href="#proyectos">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-a py-2 px-4" href="#avanzados">Avanzados</a>
+            </li>
+          </ul>     
+        </div>
+      </nav>
+    </header>
+
+    <!-- Principal -->
+      <section class="container py-md-3" id="inicio" >
+        <div class="row">
+          <div class="col-md-7">
+            <div class="pe-4 h-100 justify-content-evenly d-flex flex-column">
+              <div>
+                <h2 class="text--white text--xlls text--bold my-0">¡Hola, soy</h2> 
+                <h1 class="text--white text--xlmd text--extrabold my-3 text--lh-60">Juan Sebastian</h1>
+                <h2 class="text--white text--xlxl text--bold my-0">y soy un <span class="text--verde text--xlxs">Desarrollador FrontEnd</span></h2>
+              </div>
+              <p class="text--white mt-4">
+                Recido en la ciudad de Santiago de Cali, naci el 26/Jul/98, soy el ultimo hijo de 3, he cursado y culminado desde Primaria hasta Bachillerato, tengo un Tecnico en Instalaciones Residenciales Electricas y un Tecnologo en 
+                Analisis y Desarrollo de Sistemas Informativos...
+              </p>
+              <div>
+                <!-- <a href="https://www.facebook.com/sebastianlr26" target="_blank" class="text-decoration-none"><i class="fa-brands fa-facebook-f text--verde social-border text--lg"></i></a> -->
+                <a href="https://www.instagram.com/jlr026" target="_blank" class="text-decoration-none"><i class="fa-brands fa-instagram text--verde text--lgx  social-border"></i></a>
+                <a href="https://wa.link/2vwu2v" target="_blank" class="text-decoration-none"><i class="fa-brands fa-whatsapp text--verde text--lgx ms-2 social-border"></i></a>
+                <a href="https://www.linkedin.com/in/jsebastianlr/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-linkedin-in text--verde text--lgx ms-2 social-border"></i></a> 
+                <a href="https://github.com/juanSebastianLopez/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-github text--verde text--xiii ms-2 social-border"></i></a> 
+              </div>
+              <div class="mt-5 mb-4 my-md-3">
+                <a href="images/CV-Sebas-2024.docx.pdf" download="Hoja de Vida" class="my-4 text--smd py-3 px-4 bg--verde rounded-5 text-decoration-none text--body text--medium btn--hover">Descargar CV</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-5 my-4">
+            <div class="d-flex align-items-center justify-content-center p-2">
+              <img src="images/usario/wpp.png" alt="sebastian" class="img-fluid object-fit-cover image-principal"> 
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sobre mi -->
+      <section class="container py-5 py-lg-0" id="sobremi"> 
+        <div class="row">
+          <!-- Imagen -->
+          <div class="col-md-5 order-1 order-md-0 pt-4 p-md-5">
+            <img src="images/usario/yo-2.jpeg" alt="sebastian" class="img-fluid object-fit-cover image-principal"> 
+          </div>
+          <!-- Descripcion -->
+          <div class="col-md-7 order-0 order-md-1">
+            <div class="pe-4 h-100">
+              <div class="mt-5 mb-4">
+                <h2 class="text--white text--xlls text--bold my-0">Sobre <span class="text--verde">mí</span></h2>
+                <h2 class="text--white text--xiii text--bold my-0">Desarrollador FrontEnd</h2>
+              </div>
+              <div>
+                <p class="text--white text--md">Disfruto mucho el pasear y conocer nuevos lugares, me gusta medirme en retos y experiencias, probar diferentes comidas, visitar miradores, distraerme en el computador, me gusta mucho tambien ver jugar al <span class="text--verde text--semibold">Deportivo Cali</span> equipo de futbol del cual soy hincha y mi momento de Paz es cuando estoy con mi perrita(Ahri)</p>
+                <p class="text--white text--md">Me considero una persona muy organizada, honesta, muy cuidadoso, responsable, meticuloso y con muchas mas cualidades. Soy muy enfocado a lo que hago o a lo que me dedico, soy muy atento al detalle, ganamos mucho escuchando, me gusta probar e intentar nuevas cosas en lo personal y laboral, tambien soy un loco aficionado a los planes de acampar, tardear, senderear, peliculas, rio, etc... estoy constantemente aprendiendo y afianzando conceptos referente al Desarrollo Web. Soy apasionado por el Desarrollo FrontEnd.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Servicios -->
+      <section class="container mt-5" id="servicios">
+        <h2 class="text--white text--xlls text--bold text-center mb-5 mt-4">Mis <span class="text--verde">Servicios</span></h2> 
+          <div class="row pt-3">
+
+            <div class="col-md-6 mb-5 mb-md-0">
+              <div class="d-flex flex-column align-items-center bg--blur py-5 px-4 text-center rounded-4 card-servicios h-100">
+                <i class="fa-solid fa-code text--verde text--xlxs ms-2"></i>
+                <h2 class="text--white mt-4 mb-4">Desarrollador Web</h2>
+                <p class="text--white  mb-0">Como desarrollador tengo conocimiento en los diferentes tecnologias de programacion como son: <br> HTML, CSS, Bootstrap,TailWind, Sass, JavaScript, jQuery, NodeJS, React, TypeScript, SQL, WordPress, PHP. <br>Tambien he manejado diferentes aplicativos como: <br> Xampp, WampServer, FileZilla, ClickUp, Figma (modo desarrollador), he realizado despliegues de proyectos, estabilización de proyectos en local. He hecho tambien Landing Page, One Page desde cero y Paginas interactivas.
+                </p>
+              </div>
+            </div>
+<!-- 
+            <div class="col-md-4 mb-5 mb-md-0">
+              <div class="d-flex flex-column align-items-center bg--blur py-5 px-4 text-center rounded-4 card-servicios h-100">
+                <i class="fa-solid fa-chart-line text--verde text--xlxs ms-2"></i>
+                <h2 class="text--white mt-4 mb-4">SEO</h2>
+                <p class="text--white mb-0">Poseo conocimiento para lograr que una pagina web cumpla con todos los estandares de SEO requeridos, todo lo que requiere el posicionamiento SEO en la web, independientemente que sea en el CMS WordPress o Codigo directo. Tambien cabe agregar que sé optimizar el rendimiento de una pagina web.</p>
+              </div>
+            </div>
+-->
+            <div class="col-md-6 mb-5 mb-md-0">
+              <div class="d-flex flex-column align-items-center bg--blur py-5 px-4 text-center rounded-4 card-servicios h-100">
+                <i class="fa-solid fa-circle-check text--verde text--xlxs ms-2"></i>
+                <h2 class="text--white mt-4 mb-4">QA</h2>
+                <p class="text--white mb-0">He realizado Test de Calidad a las paginas web que salian a produccion o que en ocaciones realizaba yo. Se basaba en organizar un documento donde dejaba en evidencia las discrepancias que habian entre el activo web y el prototipo(Marvelapp), los hallazagos eran tanto visuales como funcionales, debia socializar el documento con algun desarrollador para corregirlos, aunque en ocaciones era yo quien corregia los hallazgos que salian, siempre muy minucioso y viendo que se adapte a las resoluciones de pantallas mas demandas priorizando la calidad por encima de todo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proyectos -->
+      <div class="bg--bodyAlternativo">
+        <section class="container h-100" id="proyectos">
+          <h2 class="text--white text--xlls text--bold text-center py-5">Mini <span class="text--verde">Proyectos</span></h2>
+          <div class="row">
+
+            <!--CubiC-->
+            <div class="col-md-6">
+              <div class="containers__proyectos-descripcion">
+                <img src="images/proyectos/cubiC.png" class="containers__proyectos-img" alt="cubic">
+                <div class="overlay"></div>
+                <div class="containers__proyectos-service">
+                    <h3 class="containers__proyectos-service-titulo-c">Cubic</h3>
+                    <hr class="containers__proyectos-service-linea">
+                    <h3 class="containers__proyectos-service-descr">Tomado de una pagina para Desarrolladores, en la cual practico lo que es la maquetacion con un poco de CSS y SASS.</h3>
+                    <a href="https://juansebastianlopez.github.io/cubiC/" target="_blank" class="containers__proyectos-service-a-c"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+                </div>
+              </div>
+            </div> 
+
+            <!-- Mensaje -->
+            <div class="col-md-6">
+              <div class="containers__proyectos-descripcion">
+                <img src="images/proyectos/mensaje.png" class="containers__proyectos-img" alt="Mensajes Aleatorios">
+                <div class="overlay-deportivo"></div>
+                <div class="containers__proyectos-service">
+                    <h3 class="containers__proyectos-service-titulo-c">Mensajes Aleatorios</h3>
+                    <hr class="containers__proyectos-service-linea">
+                    <h3 class="containers__proyectos-service-descr">Atravez de una API se muestran mensajes random cada que presionas el dado!</h3>
+                    <a href="https://juansebastianlopez.github.io/mensajeRandom/" target="_blank" class="containers__proyectos-service-a-m"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rabbit -->
+            <div class="col-md-6">
+              <div class="containers__proyectos-descripcion">
+                <img src="images/proyectos/rabbit.png" class="containers__proyectos-img" alt="Conejos">
+                <div class="overlay-rabbit"></div>
+                <div class="containers__proyectos-service">
+                    <h3 class="containers__proyectos-service-titulo-c">Rabbit Catch</h3>
+                    <hr class="containers__proyectos-service-linea">
+                    <h3 class="containers__proyectos-service-descr">Un juego interactivo basado en conejos, animaciones los cuales deben ser pulsado con el cursor.</h3>
+                    <a href="https://juansebastianlopez.github.io/rabbitCatch/" target="_blank" class="containers__proyectos-service-a-r"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Barber Pets-->
+            <div class="col-md-6">
+              <div class="containers__proyectos-descripcion">
+                <img src="images/proyectos/barberpets.png" class="containers__proyectos-img" alt="Barber Pets">
+                <div class="overlay-barber"></div>
+                <div class="containers__proyectos-service">
+                    <h3 class="containers__proyectos-service-titulo-c">Barber Pets</h3>
+                    <hr class="containers__proyectos-service-linea">
+                    <h3 class="containers__proyectos-service-descr">Un sitio web creado a una estetica canina la cual quiere dar a mostrar su trabajo, y servicios.</h3>
+                    <a href="https://juansebastianlopez.github.io/barberPets/index.html" target="_blank" class="containers__proyectos-service-a-p"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+                </div>  
+              </div>
+            </div>
+          
+        </section>
+      </div>
+      
+      <!-- Mas avanzados -->
+      <div class="bg--bodyPrincipal" id="avanzados">
+        <section class="container h-100">
+          <h2 class="text--white text--xlls text--bold text-center py-5">Más <span class="text--verde">Avanzados</span></h2>
+          <div class="row">
+            <!--Calcuadora de Propinas-->
+            <div class="col-md-6">
+              <div class="containers__proyectos-descripcion">
+                <img src="images/proyectos/propinas.png" class="containers__proyectos-img" alt="Calculadora de Propinas">
+                <div class="overlay-calculadora"></div>
+                <div class="containers__proyectos-service">
+                    <h3 class="containers__proyectos-service-titulo-cp">Calculador de Propinas</h3>
+                    <hr class="containers__proyectos-service-linea">
+                    <h3 class="containers__proyectos-service-descr text--lg">Realizado en un Curso bajo las tecnologias de React+TS+TailWind+Reducer. Aprendiendo a comunicar componentes via Props, aprendiendo sobre useMemo y useEffect</h3>
+                    <a href="https://tomadepedidos.netlify.app/" target="_blank" class="containers__proyectos-service-a-cp"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+                </div>
+              </div>
+            </div> 
+            <!-- Contador de Calorias -->
+            <div class="col-md-6">
+              <div class="containers__proyectos-descripcion">
+                <img src="images/proyectos/calorias.png" class="containers__proyectos-img" alt="calorias">
+                <div class="overlay-calorias"></div>
+                <div class="containers__proyectos-service">
+                    <h3 class="containers__proyectos-service-titulo-cal">Contador Calorias</h3>
+                    <hr class="containers__proyectos-service-linea">
+                    <h3 class="containers__proyectos-service-descr text--lg">Lo desarrolle mediante un curso con las tecnologias de React+TS+TailWind y ContextApi. Aprendiendo sobre el createContext y Provider</h3>
+                    <a href="https://reguladorpeso.netlify.app/" target="_blank" class="containers__proyectos-service-a-cal"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Planificador de Gastos -->
+            <div class="col-md-6">
+              <div class="containers__proyectos-descripcion">
+                <img src="images/proyectos/gastos.png" class="containers__proyectos-img" alt="Planificador de Gastos">
+                <div class="overlay-gastos"></div>
+                <div class="containers__proyectos-service">
+                    <h3 class="containers__proyectos-service-titulo-gas">Planificador de Gastos</h3>
+                    <hr class="containers__proyectos-service-linea">
+                    <h3 class="containers__proyectos-service-descr text--smd">De nuevo lo realice directamente de un curso con las tecnologias de React+TS+TailWind+useReducer y ContextApi. Aprendiendo sobre el createContext y Provider</h3>
+                    <a href="https://reguladorpeso.netlify.app/" target="_blank" class="containers__proyectos-service-a-gas"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Pacientes Veterinaria -->
+            <div class="col-md-6">
+              <div class="containers__proyectos-descripcion">
+                <img src="images/proyectos/pacientes.png" class="containers__proyectos-img" alt="Seguimiento de Pacientes">
+                <div class="overlay-pacientes"></div>
+                <div class="containers__proyectos-service">
+                    <h3 class="containers__proyectos-service-titulo-pac">Seguimiento de Pacientes</h3>
+                    <hr class="containers__proyectos-service-linea">
+                    <h3 class="containers__proyectos-service-descr text--lg">Proyecto realizado con React+TS+React Hook Form+Zustand+TailWind, todo esto mediante un curso.</h3>
+                    <a href="https://estadodepacientes.netlify.app/" target="_blank" class="containers__proyectos-service-a-pac"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    
+</body>
+
+<!-- Bootstrap -->
+
+<script src="js/main.js"></script>
+<!-- <script>
+
+  const header = document.getElementById('header');
+
+  window.addEventListener('scroll', function(e){
+    e.preventDefault;
+    valorScroll = window.scrollY;
+    valorScroll > 0 ? header.classList.add('menu-show') : header.classList.remove('menu-show')
+  })
+
+</script> -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</html>

@@ -1,0 +1,72 @@
+.navbar-nav{
+    --bs-nav-link-color: $white !important;
+}
+.nav-link-a{
+    --clip: polygon(0 0, 0 0, 0 95%, 0 100%);
+    &::after{
+        content: ' ';
+        display: block;
+        background: $verde;
+        width: 80%;
+        margin-top: 3px;
+        height: 3px;
+        clip-path: var(--clip);
+        transition: clip-path .4s; 
+        margin-left: 0px;
+    }
+    &:hover{
+        color: $verde !important;
+        --clip: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+}
+.navbar-brand{
+    text-transform: uppercase;
+    &-logo{
+        transition: all .8s;
+        width: 100%;
+        @media screen and (min-width: 789px) {
+            width: 0;
+        }
+        & a:hover{
+            transition: all .4s;
+            text-shadow: 1px 1px 2px $verde, 0 0 1em $verde, 0 0 0.2em $verde;
+            transform: none;
+            @media screen and (min-width: 789px) {
+                transform: scale(1.2);
+                cursor: pointer;
+            }
+            
+        }   
+    
+        & button{
+            border: 2px solid $white;
+        }
+    }
+}
+.navbar-nav .nav-link {
+    &:focus,
+    &:active,
+    &:focus-visible {
+      color: inherit !important;
+      outline: none;
+      box-shadow: none;
+    }
+  }
+.navbar-toggler-icon{
+    background-image: url('../images/header/menu.svg') !important;
+}
+
+.navbar-toggler:focus{
+    box-shadow: none !important;
+}
+
+.navbar-collapse{
+    //border-bottom: 2px solid $verde;
+    @media screen and (min-width: 789px) {
+        border: none;
+    }
+} 
+.menu-show{
+    backdrop-filter:blur(30px);
+    box-shadow: 0px 0px 23px 13px $verde;   
+}

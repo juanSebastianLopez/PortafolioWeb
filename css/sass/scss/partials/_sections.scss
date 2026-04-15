@@ -1,0 +1,30 @@
+section{
+    @media(min-width: 789px){
+        height: 88vh;
+        margin-top: 60px;
+
+    }
+}
+.image{
+    &-principal{
+        border-radius: 60% 80% 80% 40%/90% 90% 50% 40%;
+        border: 1px solid $verde;
+    }
+    &-sobremi{
+        border-radius: 50% 20% 200% 50%/10% 50% 10% 50%;
+        border: 1px solid $verde;
+    }
+}
+#header{
+    position: sticky;
+    top: 0;
+    left: 0;  
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+    transition: backdrop-filter 0.4s ease,
+              box-shadow 0.4s ease;
+    // @media screen and (min-width: 789px) {
+    //     position: fixed;
+    // }
+}
